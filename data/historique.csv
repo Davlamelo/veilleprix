@@ -749,3 +749,33 @@ GM027,Sel de table 1kg x24,Condiments,8.02,,False,False,2026-12-07
 GM028,Vinaigre 1L x12,Condiments,7.52,,True,False,2026-12-07
 GM029,Épices ras el hanout 500g x10,Condiments,28.23,,False,True,2026-12-07
 GM030,Olives vertes 5kg,Condiments,18.58,,False,False,2026-12-07
+GM001,Huile de tournesol 5L,Huiles,10.01,,False,False,2026-12-14
+GM002,Huile d'olive extra vierge 1L,Huiles,8.03,,False,False,2026-12-14
+GM003,Farine de blé T55 25kg,Farines,15.66,,True,False,2026-12-14
+GM004,Farine de blé T45 10kg,Farines,7.79,,True,False,2026-12-14
+GM005,Sucre granulé 50kg,Sucres,62.7,,False,False,2026-12-14
+GM006,Thé vert Chunmee 5kg,Thés & Cafés,29.51,,False,False,2026-12-14
+GM007,Café moulu 1kg,Thés & Cafés,12.14,,False,False,2026-12-14
+GM008,Riz long grain 25kg,Riz & Pâtes,34.84,,True,False,2026-12-14
+GM009,Pâtes spaghetti 500g x20,Riz & Pâtes,15.27,,False,False,2026-12-14
+GM010,Couscous moyen 25kg,Riz & Pâtes,28.47,,False,False,2026-12-14
+GM011,Tomate concentrée 4.5kg x6,Conserves,24.57,,False,False,2026-12-14
+GM012,Sardines à l'huile x50,Conserves,30.2,,False,False,2026-12-14
+GM013,Thon entier à l'huile x24,Conserves,40.88,,True,False,2026-12-14
+GM014,Pois chiches 1kg x12,Légumineuses,11.79,,True,False,2026-12-14
+GM015,Lentilles vertes 1kg x12,Légumineuses,14.84,,False,False,2026-12-14
+GM016,Lait UHT 1L x12,Laitiers,13.22,,False,True,2026-12-14
+GM017,Lait en poudre 2.5kg,Laitiers,18.71,,False,False,2026-12-14
+GM018,Beurre 200g x40,Laitiers,66.0,,False,False,2026-12-14
+GM019,Eau minérale 1.5L x6,Boissons,3.19,,False,False,2026-12-14
+GM020,Jus d'orange 1L x12,Boissons,12.8,,False,False,2026-12-14
+GM021,Soda cola 1L x12,Boissons,10.42,,False,False,2026-12-14
+GM022,Biscuits fourrés x36,Biscuiterie,11.96,,False,False,2026-12-14
+GM023,Chocolat tablette 100g x50,Biscuiterie,22.7,,True,False,2026-12-14
+GM024,Confiture abricot 850g x12,Épicerie sucrée,21.79,,False,False,2026-12-14
+GM025,Miel pur 1kg x6,Épicerie sucrée,34.09,,False,False,2026-12-14
+GM026,Dattes Deglet Nour 5kg,Épicerie sucrée,32.96,,False,False,2026-12-14
+GM027,Sel de table 1kg x24,Condiments,7.57,,False,False,2026-12-14
+GM028,Vinaigre 1L x12,Condiments,9.97,,False,False,2026-12-14
+GM029,Épices ras el hanout 500g x10,Condiments,22.45,,False,False,2026-12-14
+GM030,Olives vertes 5kg,Condiments,15.55,,False,False,2026-12-14
